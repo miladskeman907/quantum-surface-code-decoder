@@ -64,4 +64,4 @@ if __name__ == "__main__":
     qc.optimize_cnot_cancellation()
     
     print("\n--- After Optimization ---")
-   print(f"Total Gates: {len(qc.gates)}")
+   print(f"Total Gates: {len(qc.gates)}"
